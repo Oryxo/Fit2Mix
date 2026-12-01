@@ -1,0 +1,27 @@
+{
+  "experiment": "2430-parameter matched source gate distillation",
+  "seed": 6121,
+  "steps_per_arm": 4000,
+  "global_parameters": 2430,
+  "new_global_parameters": 0,
+  "trainable_parameters": 2430,
+  "arms": {
+    "truth_only": 0.0,
+    "teacher70_truth30": 0.7
+  },
+  "optimizer": "AdamW lr .001, weight_decay .001, gradient norm clip 1",
+  "sampler": "Same seed/index stream: four per eleven real sources and eleven synthetic; 55 rows with replacement",
+  "objective": "80% mean across eleven real-source means + 20% synthetic mean; log(MAE+.05)-log(fixed reference+.05)",
+  "teacher_arm": ".7 teacher log-MAE + .3 truth log-MAE, same epsilon/reference; teacher uses complete H, truth uses its observed target mask",
+  "selection": "Every 200 steps, real-only 2200 validation, equal-source true log-MAE; initial frozen parent eligible; no teacher validation for selection",
+  "state_bank": "Unchanged AdaptivePortfolioEvidence(mode=pole_repair); at most 34 states and 3238 context slots",
+  "history": "Teacher input exact float32 last3072; complete original context normalization from v20 prepared cache",
+  "normalization": "Old fullcontext center/std; both truth and teacher/state forecasts share it; no target-derived scale",
+  "no_gift_labels": true,
+  "source_shapes": {
+    "train": 12000,
+    "validation": 2200
+  },
+  "teacher_is_training_only": true,
+  "matched_parent_weights": "results/table/tinycycle_fm/portfolio_v18/expert_training/learned_route/best.pt"
+}

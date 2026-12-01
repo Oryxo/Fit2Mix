@@ -1,0 +1,188 @@
+[
+  {
+    "release": "fit2mix/_runtime/final_v33.py",
+    "source": "code/main/tinycycle_fm/final_v33.py",
+    "sha256": "25561b2b898971bba4c12fe6e69db15cd4ca1aaafd4b90cb0ca2ad8dcbf3b452",
+    "unchanged": true
+  },
+  {
+    "release": "fit2mix/_runtime/adaptive_portfolio_v18.py",
+    "source": "code/main/tinycycle_fm/adaptive_portfolio_v18.py",
+    "sha256": "963e9eb965deede2bf898b19ad8012c26f0a0429e2a25d28fbd5006f2eb69403",
+    "unchanged": true
+  },
+  {
+    "release": "fit2mix/_runtime/expert_portfolio_v18_numpy.py",
+    "source": "code/main/tinycycle_fm/expert_portfolio_v18_numpy.py",
+    "sha256": "c46e4d53cb29e501df20349cea0b05c88f52d94838d5df0e467338af0bcdb2e2",
+    "unchanged": true
+  },
+  {
+    "release": "fit2mix/_runtime/guarded_context_v25.py",
+    "source": "code/main/tinycycle_fm/guarded_context_v25.py",
+    "sha256": "ee3f7d8b357f7abb66297d6f625c596a1a66ed94818fa603bed908118b177947",
+    "unchanged": true
+  },
+  {
+    "release": "fit2mix/_runtime/robust_phase_v25.py",
+    "source": "code/main/tinycycle_fm/robust_phase_v25.py",
+    "sha256": "3584d77cadcab43b6009ffd2c6da40c526e768f31acedda63ee6fa689c4b61a1",
+    "unchanged": true
+  },
+  {
+    "release": "fit2mix/_runtime/pole_expert_portfolio_v18.py",
+    "source": "code/main/tinycycle_fm/pole_expert_portfolio_v18.py",
+    "sha256": "5efe11fe07aa371766a05adc9330e7dcdaebcbee25144517e3e4484f56df3b2a",
+    "unchanged": true
+  },
+  {
+    "release": "fit2mix/_runtime/extended_context_v24.py",
+    "source": "code/main/tinycycle_fm/extended_context_v24.py",
+    "sha256": "4eaa0c3acac23a7499dfc51f8e53b65a23b66905979b624707a0dc6f32e3632d",
+    "unchanged": true
+  },
+  {
+    "release": "fit2mix/_runtime/numpy_router_v2.py",
+    "source": "code/main/tinycycle_fm/numpy_router_v2.py",
+    "sha256": "75d6bde94f9ae7166f76cb7803611a2abf58f72c2c1ce055b5de0f52990c3928",
+    "unchanged": true
+  },
+  {
+    "release": "fit2mix/_runtime/phase_evidence_bank.py",
+    "source": "code/main/tinycycle_fm/phase_evidence_bank.py",
+    "sha256": "b83f25fefd543927d97b4198f9bdad7fba868bb39a198ce7dd73b25cf4401ec0",
+    "unchanged": true
+  },
+  {
+    "release": "fit2mix/_runtime/evidence_bank.py",
+    "source": "code/main/tinycycle_fm/evidence_bank.py",
+    "sha256": "430cefee5766d38335bc566b6f1780ab2ae850d30e6616896bbb252a0c0d1635",
+    "unchanged": true
+  },
+  {
+    "release": "fit2mix/_runtime/cycle_phase_residual.py",
+    "source": "code/main/tinycycle_fm/cycle_phase_residual.py",
+    "sha256": "34d71ad0876c0e4b354be3ac9bdc9aa2da5aae19b9c4ed2b1d9312bf49a60ac2",
+    "unchanged": true
+  },
+  {
+    "release": "fit2mix/_runtime/cycle_residual.py",
+    "source": "code/main/tinycycle_fm/cycle_residual.py",
+    "sha256": "ec6cbb6143a4f5db49614a53e93d144034e71bbe8a62b4e9caf89829caf330a7",
+    "unchanged": true
+  },
+  {
+    "release": "fit2mix/_runtime/cycle_adaptive_fast.py",
+    "source": "code/main/tinycycle_fm/cycle_adaptive_fast.py",
+    "sha256": "1303d4d4efa8a49ed602a4bc347143d10e2a3f37561e64d73ebfcb88c70f8a14",
+    "unchanged": true
+  },
+  {
+    "release": "fit2mix/_runtime/cycle_adaptive.py",
+    "source": "code/main/tinycycle_fm/cycle_adaptive.py",
+    "sha256": "4b3cca41322928e32cea4be13017673987b737120bdc0981be885f2afbaaac5e",
+    "unchanged": true
+  },
+  {
+    "release": "fit2mix/_runtime/state_bank.py",
+    "source": "code/main/tinycycle_fm/state_bank.py",
+    "sha256": "244fd281052de9189616b6adbbd1c31ae5633605901a5ef0043391ed66c9a2d9",
+    "unchanged": true
+  },
+  {
+    "release": "fit2mix/_runtime/__init__.py",
+    "source": "code/main/tinycycle_fm/__init__.py",
+    "sha256": "046922576b7157b7584b22bbe35a0a9fabd4d8a818f5302602da35e045ac5fef",
+    "unchanged": true
+  },
+  {
+    "release": "fit2mix/_runtime/router.py",
+    "source": "code/main/tinycycle_fm/router.py",
+    "sha256": "e9401e9a3110fd739978f7e6ce322daacdc1a7031b7d35b2d42b056d296a1c33",
+    "unchanged": true
+  },
+  {
+    "release": "fit2mix/_runtime/evidence_router.py",
+    "source": "code/main/tinycycle_fm/evidence_router.py",
+    "sha256": "96e034503d3d682c98a4a1edc62556be608fe72624ed5a2620ea97186747a9e7",
+    "unchanged": true
+  },
+  {
+    "release": "fit2mix/_runtime/phase_evidence_router.py",
+    "source": "code/main/tinycycle_fm/phase_evidence_router.py",
+    "sha256": "f879590059c02d7ba3644d8208a6585412acd96ceccd0783d495c1e63adf24c9",
+    "unchanged": true
+  },
+  {
+    "release": "fit2mix/_runtime/expert_portfolio_v18.py",
+    "source": "code/main/tinycycle_fm/expert_portfolio_v18.py",
+    "sha256": "62d4943197de6a732a66f9aebeb34fe84b8f7d22ae5b55a812254bc44bb723cb",
+    "unchanged": true
+  },
+  {
+    "release": "fit2mix/_runtime/export_router_v2.py",
+    "source": "code/main/tinycycle_fm/export_router_v2.py",
+    "sha256": "7a9d9cccfc3ead221dba9622b2c0fa64e111bee993acb13a9e15dcab2b99f7e0",
+    "unchanged": true
+  },
+  {
+    "release": "fit2mix/weights/best.pt",
+    "source": "results/table/tinycycle_fm/optimization_v21/gate_distillation/teacher70_truth30/best.pt",
+    "sha256": "76ba12a3da3eed8604f7107d027b16fab1970d5721265228bebdfb73e7a41c6d",
+    "unchanged": true
+  },
+  {
+    "release": "fit2mix/weights/portfolio.json",
+    "source": "results/table/tinycycle_fm/optimization_v21/gate_distillation/teacher70_truth30/numpy/portfolio.json",
+    "sha256": "41ad074c8409fe0240783f1d2f65d3ba64acb09bc6d8458118d185bbf9346582",
+    "unchanged": true
+  },
+  {
+    "release": "fit2mix/weights/expert_short/model.json",
+    "source": "results/table/tinycycle_fm/optimization_v21/gate_distillation/teacher70_truth30/numpy/expert_short/model.json",
+    "sha256": "c74cfbb3939268590345e127b70e9bc19aa4f597cba69f1a6046cbeb187e7fac",
+    "unchanged": true
+  },
+  {
+    "release": "fit2mix/weights/expert_periodic/model.json",
+    "source": "results/table/tinycycle_fm/optimization_v21/gate_distillation/teacher70_truth30/numpy/expert_periodic/model.json",
+    "sha256": "e36fab481a81e95f0d58344b7d9e6189f161e7a4b7a8778752b8478681f6a578",
+    "unchanged": true
+  },
+  {
+    "release": "fit2mix/weights/expert_local/model.json",
+    "source": "results/table/tinycycle_fm/optimization_v21/gate_distillation/teacher70_truth30/numpy/expert_local/model.json",
+    "sha256": "50d424c5f50dfc0c7ff615d25531fadc4ba073e193b7a6dc174a76b37afe00a3",
+    "unchanged": true
+  },
+  {
+    "release": "fit2mix/weights/initial_readout.pt",
+    "source": "results/table/tinycycle_fm/portfolio_v18/expert_training/learned_route/best.pt",
+    "sha256": "52971ac4573b36d595329661d30fe16b86207b218815d289538df2720342a680",
+    "unchanged": true
+  },
+  {
+    "release": "reference/training_summary.json",
+    "source": "results/table/tinycycle_fm/optimization_v21/gate_distillation/teacher70_truth30/summary.json",
+    "sha256": "13ca118248119ec9649c9f65725fdb057c5e13c2cfe723fd878360434686109e",
+    "unchanged": true
+  },
+  {
+    "release": "reference/training_design.json",
+    "source": "results/table/tinycycle_fm/optimization_v21/gate_distillation/design_frozen.json",
+    "sha256": "141761ae6112b3ffc01be365260fd2aca77db64e8ba1243512a9c5f4c49bfdf6",
+    "unchanged": true
+  },
+  {
+    "release": "reference/gift_point_results.csv",
+    "source": "results/table/tinycycle_fm/optimization_v33/full_merged/reader_teacher__robust16384_guard2/point_results.csv",
+    "sha256": "faed1912c710f39c991b0ad32a6bc3b3c0dead989c41b2b6383ef1cc24611f27",
+    "unchanged": true
+  },
+  {
+    "release": "reference/seasonal_naive.csv",
+    "source": "code/other_experiment/references/superlinear/leaderboard/results/Seasonal_Naive/all_results.csv",
+    "sha256": "d89f8247cf455a953cdfb961b1ddd8fe452bfd8e3131b641fcc54234b710d949",
+    "unchanged": true
+  }
+]

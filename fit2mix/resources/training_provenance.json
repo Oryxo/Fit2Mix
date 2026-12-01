@@ -1,0 +1,280 @@
+{
+  "arm": "teacher70_truth30",
+  "teacher_weight": 0.7,
+  "steps": 4000,
+  "seed": 6121,
+  "best_step": 3400,
+  "parent_eligible": true,
+  "global_parameters": 2430,
+  "initial_validation": {
+    "selection_score": -0.07932640254787551,
+    "by_source": {
+      "BEIJING_SUBWAY_30MIN": {
+        "log_risk": -0.461365919368954,
+        "nmae": 0.5402476649951358,
+        "nmse": 2.9053077190183014,
+        "ncmse": 1.6152966906885577,
+        "nbias2": 1.2900110283297435
+      },
+      "m5": {
+        "log_risk": -0.01702594718746591,
+        "nmae": 0.6666966889341371,
+        "nmse": 3.592319307537104,
+        "ncmse": 2.5858082614333036,
+        "nbias2": 1.0065110461038018
+      },
+      "bdg-2_panther": {
+        "log_risk": -0.035571369184453465,
+        "nmae": 0.5906965877491522,
+        "nmse": 1.1078950294249374,
+        "ncmse": 0.661626739485564,
+        "nbias2": 0.4462682899393733
+      },
+      "ideal": {
+        "log_risk": -0.016064148380540776,
+        "nmae": 0.648220155743169,
+        "nmse": 7.670057302915606,
+        "ncmse": 6.621683165455145,
+        "nbias2": 1.048374137460464
+      },
+      "australian_electricity_demand": {
+        "log_risk": -0.1406787055147799,
+        "nmae": 0.5019363908262201,
+        "nmse": 0.6364270401745222,
+        "ncmse": 0.418445884823396,
+        "nbias2": 0.21798115535112622
+      },
+      "oikolab_weather": {
+        "log_risk": -0.0683811377256851,
+        "nmae": 0.7384050389827473,
+        "nmse": 1.4187020116748896,
+        "ncmse": 0.8635828883889879,
+        "nbias2": 0.555119123285902
+      },
+      "monash_m3_monthly": {
+        "log_risk": -0.02116515509623394,
+        "nmae": 0.774841740857517,
+        "nmse": 1.4156516589003865,
+        "ncmse": 0.597071199084546,
+        "nbias2": 0.8185804598158409
+      },
+      "monash_m3_quarterly": {
+        "log_risk": -0.08920588646540108,
+        "nmae": 0.6513461403024704,
+        "nmse": 1.0535777134969933,
+        "ncmse": 0.44664464113197533,
+        "nbias2": 0.606933072365018
+      },
+      "monash_m3_yearly": {
+        "log_risk": 0.018007234274120144,
+        "nmae": 0.8377459883188553,
+        "nmse": 1.6277257231575617,
+        "ncmse": 0.4419824163869262,
+        "nbias2": 1.1857433067706358
+      },
+      "monash_m3_other": {
+        "log_risk": -0.03057360621069981,
+        "nmae": 0.4895614721803132,
+        "nmse": 0.5489414202978629,
+        "ncmse": 0.167542532594425,
+        "nbias2": 0.38139888770343783
+      },
+      "nn5_weekly": {
+        "log_risk": -0.0105657871665368,
+        "nmae": 0.8832949708482803,
+        "nmse": 1.3809370617494527,
+        "ncmse": 0.9959756888638921,
+        "nbias2": 0.3849613728855604
+      }
+    }
+  },
+  "best_validation": {
+    "selection_score": -0.08123298154519205,
+    "by_source": {
+      "BEIJING_SUBWAY_30MIN": {
+        "log_risk": -0.4695662652886142,
+        "nmae": 0.5324956243003407,
+        "nmse": 2.8534562404517634,
+        "ncmse": 1.6107951318478138,
+        "nbias2": 1.2426611086039498
+      },
+      "m5": {
+        "log_risk": -0.012869578919194557,
+        "nmae": 0.6683003239318223,
+        "nmse": 3.5712789480478593,
+        "ncmse": 2.5904503253217808,
+        "nbias2": 0.9808286227260781
+      },
+      "bdg-2_panther": {
+        "log_risk": -0.041546486490737077,
+        "nmae": 0.5873410724252591,
+        "nmse": 1.0921946205104152,
+        "ncmse": 0.6534758781743147,
+        "nbias2": 0.4387187423361007
+      },
+      "ideal": {
+        "log_risk": -0.01096273519326315,
+        "nmae": 0.6475636579285979,
+        "nmse": 7.641587398530248,
+        "ncmse": 6.608492742543274,
+        "nbias2": 1.0330946559869745
+      },
+      "australian_electricity_demand": {
+        "log_risk": -0.1399722221078381,
+        "nmae": 0.5011415760447848,
+        "nmse": 0.6264568953126262,
+        "ncmse": 0.4178897317389645,
+        "nbias2": 0.20856716357366176
+      },
+      "oikolab_weather": {
+        "log_risk": -0.07578953711778683,
+        "nmae": 0.734109266503537,
+        "nmse": 1.421768237061747,
+        "ncmse": 0.8603655370805214,
+        "nbias2": 0.5614026999812257
+      },
+      "monash_m3_monthly": {
+        "log_risk": -0.025259464968191713,
+        "nmae": 0.7725872945129285,
+        "nmse": 1.4136779326612805,
+        "ncmse": 0.5979382713001203,
+        "nbias2": 0.8157396613611604
+      },
+      "monash_m3_quarterly": {
+        "log_risk": -0.07220698400095156,
+        "nmae": 0.663868260510744,
+        "nmse": 1.0774315483734158,
+        "ncmse": 0.458322175556834,
+        "nbias2": 0.6191093728165821
+      },
+      "monash_m3_yearly": {
+        "log_risk": 0.019760708615025924,
+        "nmae": 0.8308158355092261,
+        "nmse": 1.617052404749603,
+        "ncmse": 0.4451369829102093,
+        "nbias2": 1.171915421839394
+      },
+      "monash_m3_other": {
+        "log_risk": -0.049361928646466866,
+        "nmae": 0.4883738819765721,
+        "nmse": 0.5554899416270235,
+        "ncmse": 0.1747856824373154,
+        "nbias2": 0.38070425918970807
+      },
+      "nn5_weekly": {
+        "log_risk": -0.01578830287909435,
+        "nmae": 0.8781331910259235,
+        "nmse": 1.3597577570508386,
+        "ncmse": 0.9964165427004982,
+        "nbias2": 0.3633412143503406
+      }
+    }
+  },
+  "last_validation": {
+    "step": 4000,
+    "selection_score": -0.08099674112566585,
+    "by_source": {
+      "BEIJING_SUBWAY_30MIN": {
+        "log_risk": -0.4639279105194556,
+        "nmae": 0.5316083255578163,
+        "nmse": 2.8570914923748543,
+        "ncmse": 1.6119038554906486,
+        "nbias2": 1.245187636884205
+      },
+      "m5": {
+        "log_risk": -0.014590868146621241,
+        "nmae": 0.6667168170229002,
+        "nmse": 3.565639506258323,
+        "ncmse": 2.5883470848241465,
+        "nbias2": 0.9772924214341765
+      },
+      "bdg-2_panther": {
+        "log_risk": -0.04316065503248703,
+        "nmae": 0.5875330318311736,
+        "nmse": 1.093485042065221,
+        "ncmse": 0.6553366926600629,
+        "nbias2": 0.43814834940515796
+      },
+      "ideal": {
+        "log_risk": -0.01149508533240855,
+        "nmae": 0.6467390034508698,
+        "nmse": 7.637834257098862,
+        "ncmse": 6.606843386082629,
+        "nbias2": 1.0309908710162323
+      },
+      "australian_electricity_demand": {
+        "log_risk": -0.1385526991351496,
+        "nmae": 0.49980107670952534,
+        "nmse": 0.6189975101111236,
+        "ncmse": 0.41601671806192314,
+        "nbias2": 0.2029807920492005
+      },
+      "oikolab_weather": {
+        "log_risk": -0.08163239797680731,
+        "nmae": 0.7280537736079529,
+        "nmse": 1.4002437881399723,
+        "ncmse": 0.8574622386151616,
+        "nbias2": 0.5427815495248108
+      },
+      "monash_m3_monthly": {
+        "log_risk": -0.022173110956725535,
+        "nmae": 0.7744944710687531,
+        "nmse": 1.4175811244729664,
+        "ncmse": 0.5966273803357262,
+        "nbias2": 0.8209537441372402
+      },
+      "monash_m3_quarterly": {
+        "log_risk": -0.07576776974311279,
+        "nmae": 0.6606538396543757,
+        "nmse": 1.071073781316133,
+        "ncmse": 0.4551883864420126,
+        "nbias2": 0.6158853948741205
+      },
+      "monash_m3_yearly": {
+        "log_risk": 0.013517552236714551,
+        "nmae": 0.8257990435333237,
+        "nmse": 1.6069344863147321,
+        "ncmse": 0.44059108000555824,
+        "nbias2": 1.166343406309174
+      },
+      "monash_m3_other": {
+        "log_risk": -0.03858016409133789,
+        "nmae": 0.4919001248266649,
+        "nmse": 0.5622369755404982,
+        "ncmse": 0.1776324629839069,
+        "nbias2": 0.3846045125565912
+      },
+      "nn5_weekly": {
+        "log_risk": -0.014601043684933352,
+        "nmae": 0.8794185100268208,
+        "nmse": 1.3649785317189704,
+        "ncmse": 0.9970879886143562,
+        "nbias2": 0.3678905431046144
+      }
+    }
+  },
+  "minibatch_indices_sha256": "57f7e61aea582d19bdb9b82a766a00a4ec55a8084d70e6479c39557bd277e453",
+  "changed_parameter_slots_at_best": 2430,
+  "changed_parameter_slots_at_last": 2430,
+  "training_seconds": 33.76096037501702,
+  "teacher_assets_sha256": {
+    "results/table/tinycycle_fm/optimization_v21/teacher_source14200/completion.json": "210b0f203edf332b11385cec02618c1d21064626cfca9092d1fd39381b27965b",
+    "results/table/tinycycle_fm/optimization_v21/teacher_source14200/train_teacher.npz": "0ede73f3e97f0c5e0f1c9298e648eacf9ac86e6a99baf7669917780a96b70152",
+    "results/table/tinycycle_fm/optimization_v21/teacher_source14200/train_records.json": "b39e314de0da1d12edf99031cfde541a12d07f5120880bfff29ca95e3a90e5b7",
+    "results/table/tinycycle_fm/optimization_v21/teacher_source14200/validation_teacher.npz": "c72c3afaf7c781ebc621472ee16475f0142e91e2788695f164ba70d6d91b02f5",
+    "results/table/tinycycle_fm/optimization_v21/teacher_source14200/validation_records.json": "c4f9e0073acf1a2f851b2bcd13db7440eca293a230ed2ad249ef078739f71148"
+  },
+  "pole_cache_hashes": {
+    "train": "53db3834a0f08ee508e8f8d74438f6b311a2293887e701ee11399139ee31282a",
+    "validation": "dd6a6755597c428d3ba06a13bb027336eef1ebe2d6e9bf4b07d64caee9b44dc3"
+  },
+  "normalization": "Original full context mean/std, teacher input capped3072, true target mask only for true loss",
+  "inference_bank": "AdaptivePortfolioEvidence(mode=pole_repair)",
+  "gift_targets_used": false,
+  "export_validation": {
+    "all_validation_windows": 2200,
+    "maximum_absolute_weight_difference": 6.084228887925924e-07,
+    "maximum_scaled_normalized_prediction_difference": 1.3184276234090575e-06,
+    "portfolio_sha256": "41ad074c8409fe0240783f1d2f65d3ba64acb09bc6d8458118d185bbf9346582"
+  }
+}

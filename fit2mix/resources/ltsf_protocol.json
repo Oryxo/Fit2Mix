@@ -1,0 +1,151 @@
+{
+  "datasets": [
+    {
+      "name": "ETTh1",
+      "csv_rows": 17420,
+      "channels": 7,
+      "train": [
+        0,
+        8640
+      ],
+      "validation_targets": [
+        8640,
+        11520
+      ],
+      "test_targets": [
+        11520,
+        14400
+      ],
+      "seasonality": 24,
+      "csv_sha256": "f18de3ad269cef59bb07b5438d79bb3042d3be49bdeecf01c1cd6d29695ee066",
+      "array_sha256": "931212bb485295350f08747a10319c8f24d14efa63bb8f488d7d3be81e56fc6c",
+      "csv_file": "ETT-small/ETTh1.csv"
+    },
+    {
+      "name": "ETTh2",
+      "csv_rows": 17420,
+      "channels": 7,
+      "train": [
+        0,
+        8640
+      ],
+      "validation_targets": [
+        8640,
+        11520
+      ],
+      "test_targets": [
+        11520,
+        14400
+      ],
+      "seasonality": 24,
+      "csv_sha256": "a3dc2c597b9218c7ce1cd55eb77b283fd459a1d09d753063f944967dd6b9218b",
+      "array_sha256": "8e11de1fd7028098b784def0cda49ff2019886405b538adb8aa921474cdec824",
+      "csv_file": "ETT-small/ETTh2.csv"
+    },
+    {
+      "name": "ETTm1",
+      "csv_rows": 69680,
+      "channels": 7,
+      "train": [
+        0,
+        34560
+      ],
+      "validation_targets": [
+        34560,
+        46080
+      ],
+      "test_targets": [
+        46080,
+        57600
+      ],
+      "seasonality": 96,
+      "csv_sha256": "6ce1759b1a18e3328421d5d75fadcb316c449fcd7cec32820c8dafda71986c9e",
+      "array_sha256": "1992cd4f6425881e27996d649dd2200c02b8d4aafac86a1ebf1bfc7afb818ba0",
+      "csv_file": "ETT-small/ETTm1.csv"
+    },
+    {
+      "name": "ETTm2",
+      "csv_rows": 69680,
+      "channels": 7,
+      "train": [
+        0,
+        34560
+      ],
+      "validation_targets": [
+        34560,
+        46080
+      ],
+      "test_targets": [
+        46080,
+        57600
+      ],
+      "seasonality": 96,
+      "csv_sha256": "db973ca252c6410a30d0469b13d696cf919648d0f3fd588c60f03fdbdbadd1fd",
+      "array_sha256": "7c4375d3d195dae1b26ce984be71cf6d8b0fb74e707f5f13ff1a3bd4bfacc966",
+      "csv_file": "ETT-small/ETTm2.csv"
+    },
+    {
+      "name": "Electricity",
+      "csv_rows": 26304,
+      "channels": 321,
+      "train": [
+        0,
+        18412
+      ],
+      "validation_targets": [
+        18412,
+        21044
+      ],
+      "test_targets": [
+        21044,
+        26304
+      ],
+      "seasonality": 24,
+      "csv_sha256": "7e45845d54c5219bad0ae6bc1b5316cf8ff9cead5d33fa998a5a51c2e4a497ad",
+      "array_sha256": "b065131dfcab9cd6fb8fe3a1b1d8a580bac762a5f24bca6b6bb565a07a4707d2",
+      "csv_file": "electricity/electricity.csv"
+    },
+    {
+      "name": "Traffic",
+      "csv_rows": 17544,
+      "channels": 862,
+      "train": [
+        0,
+        12280
+      ],
+      "validation_targets": [
+        12280,
+        14036
+      ],
+      "test_targets": [
+        14036,
+        17544
+      ],
+      "seasonality": 24,
+      "csv_sha256": "cb06463d56fa17d87f47027cd9389ceae82a69eddee51cdb61480e120dab0b16",
+      "array_sha256": "35880322d5ab4b7b48bf2ca9a7d36cb433ef63156056c30fbc0ef5a6bb1e099b",
+      "csv_file": "traffic/traffic.csv"
+    },
+    {
+      "name": "Weather",
+      "csv_rows": 52696,
+      "channels": 21,
+      "train": [
+        0,
+        36887
+      ],
+      "validation_targets": [
+        36887,
+        42157
+      ],
+      "test_targets": [
+        42157,
+        52696
+      ],
+      "seasonality": 144,
+      "csv_sha256": "34ee981d07313e51da2a50bb600072c8ae4a69cb4b0651f4cb93a069d7a2ba63",
+      "array_sha256": "2643459c9ac47cf70c1f724965143dc6192055a7c35746d36c6c25ceb1c90626",
+      "csv_file": "weather/weather.csv"
+    }
+  ]
+}

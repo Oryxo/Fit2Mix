@@ -1,0 +1,7 @@
+{
+  "manifest_sha256": "d89f8247cf455a953cdfb961b1ddd8fe452bfd8e3131b641fcc54234b710d949",
+  "data_py_sha256": "5a3ddfd9701418a43a8a8a15090b6e654645888cdd36912e65fd4a48608da35c",
+  "repository": "https://github.com/SalesforceAIResearch/gift-eval",
+  "expected_tasks": 97,
+  "expected_windows": 371330
+}

@@ -1,0 +1,147 @@
+{
+  "format": "tinycycle_fm_final_model_decision_v1",
+  "decision_utc": "2026-10-07T03:08:27.472203+00:00",
+  "decision": "User explicitly finalized the fixed pre-v51 model without the direct GIFT test-label training experiment.",
+  "model": "TinyCycle-FM v33",
+  "variant": "reader_teacher__robust16384_guard2",
+  "status": "final_by_user",
+  "direct_GIFT_test_label_gradient_training": false,
+  "benchmark_aware_development_and_selection": true,
+  "strict_zero_shot_certified": false,
+  "teacher_distillation": true,
+  "external_teacher_at_inference": false,
+  "per_task_test_oracle": false,
+  "global_pretrained_parameters": 2430,
+  "expert_parameters": [
+    801,
+    801,
+    801
+  ],
+  "outer_router_parameters": 27,
+  "context_caps": [
+    3072,
+    16384
+  ],
+  "bank_mechanisms": [
+    "original pole-repaired phase-evidence",
+    "robust median-phase pole-repaired evidence"
+  ],
+  "shared_readout_across_banks": true,
+  "guard_coefficient": 2.0,
+  "local_fitted_coefficients_per_bank_upper_bound": 3238,
+  "two_bank_conservative_sum": 6476,
+  "candidate_states_per_bank_upper_bound": 34,
+  "benchmark_tasks": 97,
+  "benchmark_windows": 371330,
+  "metric_scope": "Geometric mean of task metric ratios to the frozen SeasonalNaive reference.",
+  "normalized_metrics": {
+    "MASE": "0.77178253175193168377066471424449035203215265894334",
+    "MAE": "0.75949925120727429126497293723293922057335061773765",
+    "MSE": "0.58475782695701269714610839846512911245354225354119"
+  },
+  "comparison_to_frozen_super_linear": {
+    "MASE": {
+      "tinycycle_fm": 0.7717825317519317,
+      "super_linear_public_reference": 0.8567939461871741,
+      "relative_reduction_percent": 9.922037242857796,
+      "task_wins": 76
+    },
+    "MAE": {
+      "tinycycle_fm": 0.7594992512072742,
+      "super_linear_public_reference": 0.8364721745725264,
+      "relative_reduction_percent": 9.202090123869178,
+      "task_wins": 77
+    },
+    "MSE": {
+      "tinycycle_fm": 0.5847578269570127,
+      "super_linear_public_reference": 0.608952698626941,
+      "relative_reduction_percent": 3.973193931890373,
+      "task_wins": 59
+    }
+  },
+  "frozen_model_files": [
+    {
+      "path": "results/table/tinycycle_fm/optimization_v21/gate_distillation/teacher70_truth30/best.pt",
+      "sha256": "76ba12a3da3eed8604f7107d027b16fab1970d5721265228bebdfb73e7a41c6d"
+    },
+    {
+      "path": "results/table/tinycycle_fm/optimization_v21/gate_distillation/teacher70_truth30/numpy/portfolio.json",
+      "sha256": "41ad074c8409fe0240783f1d2f65d3ba64acb09bc6d8458118d185bbf9346582"
+    },
+    {
+      "path": "results/table/tinycycle_fm/optimization_v21/gate_distillation/teacher70_truth30/numpy/expert_short/model.json",
+      "sha256": "c74cfbb3939268590345e127b70e9bc19aa4f597cba69f1a6046cbeb187e7fac"
+    },
+    {
+      "path": "results/table/tinycycle_fm/optimization_v21/gate_distillation/teacher70_truth30/numpy/expert_periodic/model.json",
+      "sha256": "e36fab481a81e95f0d58344b7d9e6189f161e7a4b7a8778752b8478681f6a578"
+    },
+    {
+      "path": "results/table/tinycycle_fm/optimization_v21/gate_distillation/teacher70_truth30/numpy/expert_local/model.json",
+      "sha256": "50d424c5f50dfc0c7ff615d25531fadc4ba073e193b7a6dc174a76b37afe00a3"
+    }
+  ],
+  "evidence": [
+    {
+      "path": "results/table/tinycycle_fm/optimization_v33/full_merged/reader_teacher__robust16384_guard2/point_results.csv",
+      "sha256": "faed1912c710f39c991b0ad32a6bc3b3c0dead989c41b2b6383ef1cc24611f27"
+    },
+    {
+      "path": "results/table/tinycycle_fm/optimization_v33/full_merged/reader_teacher__robust16384_guard2/identity.json",
+      "sha256": "f453bc898f6ebdfed9c72fa16851ce85f8585e3b4f5c1cf92af1676815244019"
+    },
+    {
+      "path": "results/table/tinycycle_fm/optimization_v33/full_merged/reader_teacher__robust16384_guard2/model_manifest.json",
+      "sha256": "5ed45218ef73e0851d53d339653e410cd143f6e9c4470615ca531c989328403e"
+    },
+    {
+      "path": "results/table/tinycycle_fm/optimization_v33/full_results_independent_review/verification.json",
+      "sha256": "b2c2645d8bd59dd4d020804c7f53a012f4c4d5d0062b1cecfdf1e59c6e2c2952"
+    },
+    {
+      "path": "code/other_experiment/references/superlinear/leaderboard/results/Super-Linear/all_results.csv",
+      "sha256": "b4b2710a09a6cdb79793452fb8bb2472c02f5985f82efd9012bffa76eb9ca6b2"
+    },
+    {
+      "path": "code/other_experiment/references/superlinear/leaderboard/results/Seasonal_Naive/all_results.csv",
+      "sha256": "d89f8247cf455a953cdfb961b1ddd8fe452bfd8e3131b641fcc54234b710d949"
+    }
+  ],
+  "runtime": {
+    "implementation": "code/main/tinycycle_fm/composed_readouts_v33.py:ComposedReadoutsV33.predict",
+    "variant": "reader_teacher__robust16384_guard2",
+    "note": "Existing experiment group loads four readouts (9720 weights); only one 2430-weight readout is active for this selected model. No new standalone package is claimed."
+  },
+  "historical_selection": {
+    "path": "results/table/tinycycle_fm/selected_model.json",
+    "sha256": "e1bfe1d3c141d1a981dd76c269ffd698919175bf35b72f4fe5237c33c2b0bb5a",
+    "role": "Preserved historical v18 selection; this new final decision is authoritative for current work."
+  },
+  "excluded": [
+    "v51_test_trained weights and in-sample scores",
+    "per-task test-best oracle"
+  ],
+  "limitations": [
+    "The selected model was developed and selected with knowledge of GIFT performance; not an untouched blind benchmark.",
+    "Source content deduplication and teacher training-data overlap are not exhaustively established.",
+    "Super-Linear scores are a frozen public submission, not a matched-hardware local rerun or a certified identical-data comparison.",
+    "Shared pretrained weights exclude temporary history-fitted coefficients; parameter count alone does not establish a latency ratio.",
+    "The previous 3-percent target against the frozen next-generation reference has not been reached."
+  ],
+  "source_training": {
+    "teacher_model": "autogluon/chronos-2-small",
+    "teacher_revision": "ddec01313e50b6bc58ebaa92ede81bc24a3d9f9a",
+    "teacher_parameters": 27934624,
+    "teacher_required_at_inference": false,
+    "source_training_windows": 12000,
+    "source_validation_windows": 2200,
+    "real_sources": 11,
+    "synthetic_families": 7,
+    "training_steps": 4000,
+    "selected_source_validation_step": 3400,
+    "seed": 6121,
+    "loss": "0.7*log(normalized_MAE_to_teacher+0.05)+0.3*log(normalized_MAE_to_source_truth+0.05)-log(fixed_reference+0.05); source-level balancing follows recorded v21 protocol.",
+    "provenance_path": "results/table/tinycycle_fm/optimization_v21/teacher_provenance/README.md",
+    "provenance_sha256": "1410bf6534c052cbc3240b9d989ff1866509f310a2294917ec676f02768ee372"
+  }
+}

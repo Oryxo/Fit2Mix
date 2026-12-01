@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-02",
+  "package": "Fit2Mix 1.0.0",
+  "passed": true,
+  "environment": {
+    "python": "3.12.13",
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "dependencies": {
+      "numpy": "2.1.2",
+      "torch": "2.7.1",
+      "pandas": "2.3.3",
+      "gluonts": "0.16.2",
+      "datasets": "4.8.5",
+      "setuptools": "84.0.0"
+    }
+  },
+  "frozen_files": {
+    "source_weight_and_reference_copies": 31,
+    "all_original_sha256_verified": true
+  },
+  "inference": {
+    "generated_original_runtime_cases": 10,
+    "all_bit_equal_on_this_machine": true,
+    "no_torch_imported": true,
+    "isolated_directory_passed": true,
+    "csv_cli_steps": 96,
+    "release_unittests_passed": 6
+  },
+  "training": {
+    "all_tensors_bit_equal": true,
+    "max_parameter_absolute_difference": 0.0,
+    "max_forecast_absolute_difference": 0.0,
+    "best_step": 3400,
+    "training_steps": 4000,
+    "training_windows": 12000,
+    "validation_windows": 2200,
+    "minibatch_hash_matches": true,
+    "validation_score": -0.08123298154519205,
+    "original_validation_score": -0.08123298154519205
+  },
+  "new_source_preparation": {
+    "generated_windows": 12,
+    "safe_npz_roundtrip_passed": true
+  },
+  "evaluation": {
+    "official_gluonts_metric_parity_passed": true,
+    "chunk_and_resume_self_tests_passed": true,
+    "archived_97_task_aggregation_verified": true,
+    "full_gift_rerun": false,
+    "full_ltsf_rerun": false,
+    "raw_ltsf_preparer_executed": false,
+    "reason_raw_ltsf_not_executed": "Raw CSV data and scikit-learn were not loaded in the packaging environment."
+  },
+  "packaging": {
+    "wheel_built": true,
+    "wheel_installed_in_separate_directory": true,
+    "installed_inference_and_assets_passed": true,
+    "english_readme_documentation_and_comments": true
+  },
+  "scope": "Tests validate packaging and exact historical readout retraining with locally available original caches. Raw data, teacher predictions and generated training caches are not redistributed."
+}
