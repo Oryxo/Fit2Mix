@@ -18,7 +18,7 @@ from .guarded_context_v25 import guard_from_cached
 from .robust_phase_v25 import RobustPhaseEvidenceV25
 
 ROOT = Path(__file__).resolve().parents[3]
-DEFAULT_SELECTION = ROOT / 'results/table/tinycycle_fm/final_model.json'
+DEFAULT_SELECTION = Path(__file__).resolve().parents[1] / 'weights/final_model.json'
 VARIANT = 'reader_teacher__robust16384_guard2'
 RUNTIME_FILES = (
     'final_v33.py', 'adaptive_portfolio_v18.py', 'expert_portfolio_v18_numpy.py',

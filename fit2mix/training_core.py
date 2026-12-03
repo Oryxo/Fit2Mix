@@ -107,7 +107,7 @@ def export_portfolio(model, destination, provenance):
                       'model_state': expert.state_dict(), 'training_metadata': provenance}
         torch.save(checkpoint, folder / 'best.pt')
         export_router_v2(folder / 'best.pt', folder / 'model.json')
-    payload = {'format': 'tinycycle_expert_portfolio_v18', 'parameters': 2430,
+    payload = {'format': 'fit2mix_expert_portfolio_v1', 'parameters': 2430,
                'feature_names': list(SUMMARY_NAMES),
                'experts': {name: {'file': 'expert_' + name + '/model.json',
                                   'sha256': sha(destination / ('expert_' + name) / 'model.json')}

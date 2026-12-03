@@ -14,7 +14,7 @@ import numpy as np
 
 from .state_bank import FEATURE_NAMES
 
-FORMAT = "tinycycle_fm.numpy_router"
+FORMAT = "fit2mix.numpy_router"
 FORMAT_VERSION = 2
 BASE_WEIGHTS = ("network.0.weight", "network.0.bias", "network.2.weight", "log_prior_strength")
 RELATIVE_MODELS = {"BalancedCycleRouter", "LeadCycleRouter", "PhaseCycleRouter"}

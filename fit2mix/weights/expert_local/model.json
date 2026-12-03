@@ -1,5 +1,5 @@
 {
-  "format": "tinycycle_fm.numpy_router",
+  "format": "fit2mix.numpy_router",
   "format_version": 2,
   "dtype": "float32",
   "model_kind": "PhaseEvidenceCycleRouter",
@@ -948,13 +948,13 @@
   },
   "derived_constants": {},
   "runtime_sha256": {
-    "__init__.py": "046922576b7157b7584b22bbe35a0a9fabd4d8a818f5302602da35e045ac5fef",
+    "__init__.py": "9e1b7760cc450e165c62b56e9680c9d482130bc547d001aa07efc688af0b848c",
     "cycle_adaptive.py": "4b3cca41322928e32cea4be13017673987b737120bdc0981be885f2afbaaac5e",
     "cycle_adaptive_fast.py": "1303d4d4efa8a49ed602a4bc347143d10e2a3f37561e64d73ebfcb88c70f8a14",
     "cycle_phase_residual.py": "34d71ad0876c0e4b354be3ac9bdc9aa2da5aae19b9c4ed2b1d9312bf49a60ac2",
     "cycle_residual.py": "ec6cbb6143a4f5db49614a53e93d144034e71bbe8a62b4e9caf89829caf330a7",
     "evidence_bank.py": "430cefee5766d38335bc566b6f1780ab2ae850d30e6616896bbb252a0c0d1635",
-    "numpy_router_v2.py": "75d6bde94f9ae7166f76cb7803611a2abf58f72c2c1ce055b5de0f52990c3928",
+    "numpy_router_v2.py": "9693556c802f916f6a5d0d2d5490124aff9c45acefcf092510981ad766fe6a32",
     "phase_evidence_bank.py": "b83f25fefd543927d97b4198f9bdad7fba868bb39a198ce7dd73b25cf4401ec0",
     "state_bank.py": "244fd281052de9189616b6adbbd1c31ae5633605901a5ef0043391ed66c9a2d9"
   },
@@ -978,5 +978,5 @@
     "source_model_sha256": "f879590059c02d7ba3644d8208a6585412acd96ceccd0783d495c1e63adf24c9",
     "bank_override": false
   },
-  "payload_sha256": "b3f30b7bda44e3164f3eafd535a6ba7c407edf552939aaaa675bd3c464fc42df"
+  "payload_sha256": "be64cb9cfcfcc8ee719f0203c24aa592314ac487f32415d213dc61a83baf3b35"
 }

@@ -23,5 +23,5 @@
     "validation": 2200
   },
   "teacher_is_training_only": true,
-  "matched_parent_weights": "results/table/tinycycle_fm/portfolio_v18/expert_training/learned_route/best.pt"
+  "matched_parent_weights": "fit2mix/weights/initial_readout.pt"
 }

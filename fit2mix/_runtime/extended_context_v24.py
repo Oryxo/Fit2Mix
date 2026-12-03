@@ -1,4 +1,4 @@
-"""Reuse one frozen 2430-weight TinyCycle portfolio at larger history caps.
+"""Reuse one frozen 2430-weight Fit2Mix portfolio at larger history caps.
 
 The statistical/model state construction is unchanged. The extra observations
 and their computation are an explicit inference-budget change, not training.
@@ -10,7 +10,7 @@ from .pole_expert_portfolio_v18 import PoleExpertPortfolioV18
 CAPS = (3072, 8192, 16384)
 VARIANTS = ('v18_control', 'context8192', 'context8192_blend25', 'context8192_blend50',
             'context16384', 'context16384_blend25', 'context16384_blend50')
-DESIGN = dict(format='tinycycle_extended_context_v24', history_caps=list(CAPS),
+DESIGN = dict(format='fit2mix_extended_context_v24', history_caps=list(CAPS),
               global_parameters=2430, pretrained_weights_unchanged=True,
               local_parameter_slots_peak_upper_bound=3238,
               sum_of_three_per_bank_active_slot_bounds=9714,

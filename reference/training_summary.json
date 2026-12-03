@@ -258,11 +258,11 @@
   "changed_parameter_slots_at_last": 2430,
   "training_seconds": 33.76096037501702,
   "teacher_assets_sha256": {
-    "results/table/tinycycle_fm/optimization_v21/teacher_source14200/completion.json": "210b0f203edf332b11385cec02618c1d21064626cfca9092d1fd39381b27965b",
-    "results/table/tinycycle_fm/optimization_v21/teacher_source14200/train_teacher.npz": "0ede73f3e97f0c5e0f1c9298e648eacf9ac86e6a99baf7669917780a96b70152",
-    "results/table/tinycycle_fm/optimization_v21/teacher_source14200/train_records.json": "b39e314de0da1d12edf99031cfde541a12d07f5120880bfff29ca95e3a90e5b7",
-    "results/table/tinycycle_fm/optimization_v21/teacher_source14200/validation_teacher.npz": "c72c3afaf7c781ebc621472ee16475f0142e91e2788695f164ba70d6d91b02f5",
-    "results/table/tinycycle_fm/optimization_v21/teacher_source14200/validation_records.json": "c4f9e0073acf1a2f851b2bcd13db7440eca293a230ed2ad249ef078739f71148"
+    "fit2mix/source_training/teacher_source14200/completion.json": "210b0f203edf332b11385cec02618c1d21064626cfca9092d1fd39381b27965b",
+    "fit2mix/source_training/teacher_source14200/train_teacher.npz": "0ede73f3e97f0c5e0f1c9298e648eacf9ac86e6a99baf7669917780a96b70152",
+    "fit2mix/source_training/teacher_source14200/train_records.json": "b39e314de0da1d12edf99031cfde541a12d07f5120880bfff29ca95e3a90e5b7",
+    "fit2mix/source_training/teacher_source14200/validation_teacher.npz": "c72c3afaf7c781ebc621472ee16475f0142e91e2788695f164ba70d6d91b02f5",
+    "fit2mix/source_training/teacher_source14200/validation_records.json": "c4f9e0073acf1a2f851b2bcd13db7440eca293a230ed2ad249ef078739f71148"
   },
   "pole_cache_hashes": {
     "train": "53db3834a0f08ee508e8f8d74438f6b311a2293887e701ee11399139ee31282a",

@@ -1,5 +1,5 @@
 {
-  "format": "tinycycle_expert_portfolio_v18",
+  "format": "fit2mix_expert_portfolio_v1",
   "parameters": 2430,
   "feature_names": [
     "log_context_length",
@@ -14,15 +14,15 @@
   "experts": {
     "short": {
       "file": "expert_short/model.json",
-      "sha256": "c74cfbb3939268590345e127b70e9bc19aa4f597cba69f1a6046cbeb187e7fac"
+      "sha256": "5f4ffafecbfed2ab09ae4a57befd42bf1dcb10b5c50fb9baf7ec642aa048e488"
     },
     "periodic": {
       "file": "expert_periodic/model.json",
-      "sha256": "e36fab481a81e95f0d58344b7d9e6189f161e7a4b7a8778752b8478681f6a578"
+      "sha256": "03d0c9ca8df72ab9262025a0798c80e4457060040eaba18c567dbf27e989032f"
     },
     "local": {
       "file": "expert_local/model.json",
-      "sha256": "50d424c5f50dfc0c7ff615d25531fadc4ba073e193b7a6dc174a76b37afe00a3"
+      "sha256": "4c9a6441dffc3eebdca4c5919536a7a13fa99b9badf8bd61e755aba8dfbc1842"
     }
   },
   "router_weight": [
@@ -62,7 +62,7 @@
     0.16033567488193512,
     0.009062299504876137
   ],
-  "numpy_module_sha256": "c46e4d53cb29e501df20349cea0b05c88f52d94838d5df0e467338af0bcdb2e2",
+  "numpy_module_sha256": "11ad5f72b2cd015112541db61830291354ef6a42cb43a749192d35cca828bc89",
   "inference_bank": "AdaptivePortfolioEvidence(mode=pole_repair)",
   "provenance": {
     "arm": "teacher70_truth30",
@@ -324,11 +324,11 @@
     "changed_parameter_slots_at_last": 2430,
     "training_seconds": 33.76096037501702,
     "teacher_assets_sha256": {
-      "results/table/tinycycle_fm/optimization_v21/teacher_source14200/completion.json": "210b0f203edf332b11385cec02618c1d21064626cfca9092d1fd39381b27965b",
-      "results/table/tinycycle_fm/optimization_v21/teacher_source14200/train_teacher.npz": "0ede73f3e97f0c5e0f1c9298e648eacf9ac86e6a99baf7669917780a96b70152",
-      "results/table/tinycycle_fm/optimization_v21/teacher_source14200/train_records.json": "b39e314de0da1d12edf99031cfde541a12d07f5120880bfff29ca95e3a90e5b7",
-      "results/table/tinycycle_fm/optimization_v21/teacher_source14200/validation_teacher.npz": "c72c3afaf7c781ebc621472ee16475f0142e91e2788695f164ba70d6d91b02f5",
-      "results/table/tinycycle_fm/optimization_v21/teacher_source14200/validation_records.json": "c4f9e0073acf1a2f851b2bcd13db7440eca293a230ed2ad249ef078739f71148"
+      "fit2mix/source_training/teacher_source14200/completion.json": "210b0f203edf332b11385cec02618c1d21064626cfca9092d1fd39381b27965b",
+      "fit2mix/source_training/teacher_source14200/train_teacher.npz": "0ede73f3e97f0c5e0f1c9298e648eacf9ac86e6a99baf7669917780a96b70152",
+      "fit2mix/source_training/teacher_source14200/train_records.json": "b39e314de0da1d12edf99031cfde541a12d07f5120880bfff29ca95e3a90e5b7",
+      "fit2mix/source_training/teacher_source14200/validation_teacher.npz": "c72c3afaf7c781ebc621472ee16475f0142e91e2788695f164ba70d6d91b02f5",
+      "fit2mix/source_training/teacher_source14200/validation_records.json": "c4f9e0073acf1a2f851b2bcd13db7440eca293a230ed2ad249ef078739f71148"
     },
     "pole_cache_hashes": {
       "train": "53db3834a0f08ee508e8f8d74438f6b311a2293887e701ee11399139ee31282a",
@@ -338,5 +338,5 @@
     "inference_bank": "AdaptivePortfolioEvidence(mode=pole_repair)",
     "gift_targets_used": false
   },
-  "payload_sha256": "76f966cf047f84069ace69d08e1fa874538e28964f23275b4ee215f3af92c2ab"
+  "payload_sha256": "a71d9d982af5352a55abf55717e59da6552657266b5f40a7ba3c271682fbab83"
 }

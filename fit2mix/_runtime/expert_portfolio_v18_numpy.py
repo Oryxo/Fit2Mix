@@ -49,7 +49,7 @@ def structural_membership(summary):
 class NumpyExpertPortfolioV18:
     def __init__(self,path):
         path=Path(path);payload=json.loads(path.read_text())
-        if payload.get('format')!='tinycycle_expert_portfolio_v18':raise ValueError('Unknown portfolio format')
+        if payload.get('format')!='fit2mix_expert_portfolio_v1':raise ValueError('Unknown portfolio format')
         digest=payload.get('payload_sha256');body={k:v for k,v in payload.items() if k!='payload_sha256'}
         if canonical_sha256(body)!=digest:raise ValueError('Portfolio payload hash mismatch')
         if payload['feature_names']!=list(SUMMARY_NAMES) or payload['parameters']!=2430:raise ValueError('Invalid portfolio schema')

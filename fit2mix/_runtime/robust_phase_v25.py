@@ -8,7 +8,7 @@ from .pole_expert_portfolio_v18 import PoleExpertPortfolioV18
 CAPS=(3072,8192,16384)
 VARIANTS=('v18_control',)+tuple(name for cap in CAPS for name in
     (f'robust{cap}',f'robust{cap}_blend25',f'robust{cap}_blend50'))
-DESIGN=dict(format='tinycycle_robust_phase_v25',global_parameters=2430,
+DESIGN=dict(format='fit2mix_robust_phase_v25',global_parameters=2430,
     local_parameter_slots_peak_upper_bound=3238,history_caps=list(CAPS),
     change='Only additive phase decomposition: observed median center/shift and median of observed residuals plus two zero pseudo-observations per phase',
     phase_identifiability='Subtract each template arithmetic mean after its L1 update',

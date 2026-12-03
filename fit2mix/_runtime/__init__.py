@@ -1,12 +1,9 @@
 """Lightweight cycle forecasting; NumPy inference does not import PyTorch."""
 
-__all__ = ["ForecastDetails", "TinyCycleFM", "CycleRouter"]
+__all__ = ["CycleRouter"]
 
 
 def __getattr__(name):
-    if name in ("ForecastDetails", "TinyCycleFM"):
-        from . import model
-        return getattr(model, name)
     if name == "CycleRouter":
         from .router import CycleRouter
         return CycleRouter

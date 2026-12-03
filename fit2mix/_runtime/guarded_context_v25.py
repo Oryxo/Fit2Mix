@@ -16,7 +16,7 @@ SPECS = {f'context{cap}_guard{label}': (cap, coefficient)
          for cap in CAPS for label, coefficient in (('05', 0.5), ('1', 1.0), ('2', 2.0))}
 VARIANTS = ('v18_control', *SPECS)
 DESIGN = dict(
-    format='tinycycle_guarded_context_v25', variants=list(VARIANTS), long_context_caps=list(CAPS),
+    format='fit2mix_guarded_context_v25', variants=list(VARIANTS), long_context_caps=list(CAPS),
     fixed_coefficients=list(COEFFICIENTS), shared_global_parameters=2430, new_global_parameters=0,
     new_context_fitted_coefficients=0, per_bank_active_coefficients_upper_bound=3238,
     single_variant_maximum_distinct_bank_calls=2, group_maximum_distinct_bank_calls=3,
