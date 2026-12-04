@@ -1,4 +1,4 @@
-# Fit2Mix: Decoupling Local Dynamics Extrapolation from Pretrained Combination for Time Series Forecasting
+# Fit2Mix: Zero-Shot Time Series Forecasting with 2k Parameters
 
 **Xiang Ao**, **Fanda Fan\***, **Jianfeng Zhan**  
 *Institute of Computing Technology, Chinese Academy of Sciences*
@@ -110,11 +110,13 @@ Code and model weights are released under the [MIT License](LICENSE). Third-part
 ## Citation
 
 ```bibtex
-@article{ao2026fit2mix,
-  title   = {Fit2Mix: Decoupling Local Dynamics Extrapolation from Pretrained Combination for Time Series Forecasting},
-  author  = {Ao, Xiang and Fan, Fanda and Zhan, Jianfeng},
-  year    = {2026},
-  note    = {Preprint},
-  url     = {https://github.com/AStar678/Fit2Mix}
+@misc{ao2026fit2mixzeroshottimeseries,
+      title={Fit2Mix: Zero-Shot Time Series Forecasting with 2k Parameters}, 
+      author={Xiang Ao and Fanda Fan and Jianfeng Zhan},
+      year={2026},
+      eprint={2612.04974},
+      archivePrefix={arXiv},
+      primaryClass={cs.LG},
+      url={https://arxiv.org/abs/2612.04974}, 
 }
 ```
